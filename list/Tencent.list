@@ -11,7 +11,6 @@ IP-CIDR,101.32.133.16/32,no-resolve
 IP-CIDR,101.32.133.209/32,no-resolve
 IP-CIDR,101.32.133.53/32,no-resolve
 IP-CIDR,103.238.16.0/23,no-resolve
-IP-CIDR,103.7.28.0/22,no-resolve
 IP-CIDR,119.147.8.78/32,no-resolve
 IP-CIDR,120.41.44.0/32,no-resolve
 IP-CIDR,122.5.0.129/32,no-resolve
