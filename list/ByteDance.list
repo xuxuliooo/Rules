@@ -42,7 +42,6 @@ DOMAIN-SUFFIX,bytedns2.com
 DOMAIN-SUFFIX,bytednsdoc.com
 DOMAIN-SUFFIX,byteeffecttos.com
 DOMAIN-SUFFIX,bytefcdn.com
-DOMAIN-SUFFIX,bytefcdnrd.com
 DOMAIN-SUFFIX,bytegslb.com
 DOMAIN-SUFFIX,bytelb.net
 DOMAIN-SUFFIX,bytelove.cn
@@ -99,7 +98,6 @@ DOMAIN-SUFFIX,faceu.com.cn
 DOMAIN-SUFFIX,faceu.mobi
 DOMAIN-SUFFIX,faceu.net
 DOMAIN-SUFFIX,fanqiecopyright.com
-DOMAIN-SUFFIX,fanqieopen.com
 DOMAIN-SUFFIX,fanqieopenpic.com
 DOMAIN-SUFFIX,fanqieopenstatic.com
 DOMAIN-SUFFIX,fanqieopenvod.com
@@ -119,7 +117,6 @@ DOMAIN-SUFFIX,fqnovelpic.com
 DOMAIN-SUFFIX,fqnovelstatic.com
 DOMAIN-SUFFIX,fqnovelvod.com
 DOMAIN-SUFFIX,fullluckcalendar.com
-DOMAIN-SUFFIX,gifshow.com
 DOMAIN-SUFFIX,gogokid.com
 DOMAIN-SUFFIX,gogokid.com.cn
 DOMAIN-SUFFIX,goodluckcalendar.com
@@ -192,7 +189,6 @@ DOMAIN-SUFFIX,juliangyinqing.com
 DOMAIN-SUFFIX,juliangyinqing.net
 DOMAIN-SUFFIX,knightedge.com
 DOMAIN-SUFFIX,kolbuyer.cn
-DOMAIN-SUFFIX,kspkg.com
 DOMAIN-SUFFIX,larksuite.com
 DOMAIN-SUFFIX,larksuitecdn.com
 DOMAIN-SUFFIX,lingovalley-cdn.cn
@@ -351,22 +347,11 @@ DOMAIN-SUFFIX,zjgslb.com
 DOMAIN-SUFFIX,zjurl.cn
 DOMAIN-SUFFIX,zlinkurl.cn
 DOMAIN-SUFFIX,zlinkurl.com
-DOMAIN-SUFFIX,amemv.com
 DOMAIN-SUFFIX,bytegecko.com
 DOMAIN-SUFFIX,bytegoofy.com
 DOMAIN-SUFFIX,bytehwm.com
 DOMAIN-SUFFIX,byteimg.com
 DOMAIN-SUFFIX,bytescm.com
-DOMAIN-SUFFIX,douyincdn.com
-DOMAIN-SUFFIX,douyinpic.com
-DOMAIN-SUFFIX,douyinstatic.com
-DOMAIN-SUFFIX,douyinvod.com
 DOMAIN-SUFFIX,ibytedapm.com
-DOMAIN-SUFFIX,idouyinvod.com
-DOMAIN-SUFFIX,ixigua.com
-DOMAIN-SUFFIX,ixiguavideo.com
-DOMAIN-SUFFIX,pstatp.com
-DOMAIN-SUFFIX,toutiao.com
 DOMAIN-SUFFIX,zijieapi.com
-USER-AGENT,TikTok*
 IP-CIDR,114.246.10.65/32,no-resolve
